@@ -1,0 +1,19 @@
+project_id = "lcrltfrnatjepmfmvzia"
+
+[functions.ai-insights]
+verify_jwt = false
+
+[functions.get-aqi]
+verify_jwt = false
+
+[functions.aqi-assistant]
+verify_jwt = false
+
+[functions.search-cities]
+verify_jwt = false
+
+[functions.get-weekly-accuracy]
+verify_jwt = false
+
+[functions.predict-aqi-from-pollutants]
+verify_jwt = false
